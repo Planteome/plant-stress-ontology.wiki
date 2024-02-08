@@ -1,4 +1,4 @@
-Welcome to the plant-stress-ontology wiki!
+Welcome to the plant-stress-ontology wiki
 
 Notes on generating the OWL and OBO files: 
 * Run pattern apply ---> direct into 'ontology-of-plant-stress.owl'
