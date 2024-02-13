@@ -3,8 +3,10 @@
 This repository is set up using the OBO Foundry standard [ODK](https://github.com/INCATools/ontology-development-kit).  
 
 ## Instructions to install ODK and how to run the imports, patterns and releases:
+
 * For setting up Docker and ODK follow the steps here: [https://oboacademy.github.io/obook/howto/odk-setup/](https://oboacademy.github.io/obook/howto/odk-setup/)
-** Clone the Plant Stress Ontology repository, if not already done, and pull any updates  
+
+* Clone the Plant Stress Ontology repository, if not already done, and pull any updates  
 
 * Go to the PSO/src/ontology folder and run the following commands depending on what’s needed:
 
