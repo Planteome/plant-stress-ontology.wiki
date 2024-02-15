@@ -45,6 +45,7 @@
 
 * PSO:0000192 to PSO:0000231 cassava diseases
 
+(not currently in ontology)
 * PSO:0000232 cassava scale
 * PSO:0000233 cassava whitefly
 * PSO:0000234 caliothrips masculinus
@@ -59,9 +60,14 @@
 
 
 
-* PSO:0100001 plant bacterial disease	
-* PSO:0100002 plant fungal disease	
+* PSO:0100001 plant bacterial disease
+* PSO:0100002 plant fungal disease
 * PSO:0100003 plant viral disease
 * PSO:0100004 nematode damage
-* PSO:0100005 plant oomycete disease	
-* PSO:0100006 insect damage	
+* PSO:0100005 plant oomycete disease
+* PSO:0100006 insect damage (not currently in ontology)
+
+* PSO:0100010 to PSO:0100117 Species grouping terms (not currently in ontology)
+
+
+
