@@ -10,3 +10,36 @@
 * PSO:0000010 n/a
 * PSO:0000011 biotic plant stress
 * PSO:0000012 abiotic plant stress
+* PSO:0000013 plant disease
+* PSO:0000014 n/a
+* PSO:0000015 n/a
+* PSO:0000016 n/a
+* PSO:0000017 n/a
+* PSO:0000018 n/a
+* PSO:0000019 n/a
+* PSO:0000020 Bipolaris oryzae pecky rice fungal disease
+* PSO:0000021 Curvularia pecky rice fungal disease
+* PSO:0000022 Fusarium pecky rice fungal disease
+* PSO:0000023 to PSO:0000119 maize diseases
+* PSO:0000124 to PSO:0000176 rice diseases
+* PSO:0000177 wheat bacterial disease	
+* PSO:0000178 wheat bacterial leaf blight	
+* PSO:0000179 wheat fungal disease
+* PSO:0000180 wheat viral disease	 
+* PSO:0000181 maize Gonatobotrys simplex minor ear rot fungal disease
+* PSO:0000182 maize Ascochyta ischaemi yellow leaf blight fungal disease
+* PSO:0000183 rice leaf smut fungal disease
+* PSO:0000184 Microdochium oryzae pecky rice fungal disease
+* PSO:0000185 wheat oomycete disease	
+* PSO:0000186 rice oomycete disease
+* PSO:0000187 maize oomycete disease	
+* PSO:0000188 cassava oomycete disease	
+
+
+
+
+
+* PSO:0100001 plant bacterial disease	
+* PSO:0100002 plant fungal disease	
+* PSO:0100003 plant viral disease	
+* PSO:0100005 plant oomycete disease	
