@@ -20,13 +20,13 @@
 * PSO:0000020 Bipolaris oryzae pecky rice fungal disease
 * PSO:0000021 Curvularia pecky rice fungal disease
 * PSO:0000022 Fusarium pecky rice fungal disease
-
+***
 * PSO:0000023 to PSO:0000119 maize diseases
-
+***
 * PSO:0000120 to PSO:0000123- n/a
-
+***
 * PSO:0000124 to PSO:0000176 rice diseases
-
+***
 * PSO:0000177 wheat bacterial disease	
 * PSO:0000178 wheat bacterial leaf blight	
 * PSO:0000179 wheat fungal disease
@@ -42,30 +42,29 @@
 * PSO:0000189 cassava Fungal disease	
 * PSO:0000190 cassava bacterial disease
 * PSO:0000191 cassava viral disease
-
+***
 * PSO:0000192 to PSO:0000231 cassava diseases
-
-(not currently in ontology)
-* PSO:0000232 cassava scale
-* PSO:0000233 cassava whitefly
-* PSO:0000234 caliothrips masculinus
+***
+* PSO:0000232 cassava scale (not currently in ontology)
+* PSO:0000233 cassava whitefly (not currently in ontology)
+* PSO:0000234 caliothrips masculinus (not currently in ontology)
 * PSO:0000235 cassava brown streak virus disease
-* PSO:0000236 cassava green mite
-* PSO:0000237 acaro solitario
-* PSO:0000238 cassava mealybug
+* PSO:0000236 cassava green mite (not currently in ontology)
+* PSO:0000237 acaro solitario (not currently in ontology)
+* PSO:0000238 cassava mealybug (not currently in ontology)
 * PSO:0000239 cassava Piptoporellus root rot fungal disease
-* PSO:0000240 arachnid damage	
-* PSO:0000241 bird damage	
-* PSO:0000242 rodent damage
+* PSO:0000240 arachnid damage (not currently in ontology)
+* PSO:0000241 bird damage (not currently in ontology)
+* PSO:0000242 rodent damage (not currently in ontology)
 
-
+***
 
 * PSO:0100001 plant bacterial disease
 * PSO:0100002 plant fungal disease
 * PSO:0100003 plant viral disease
 * PSO:0100004 nematode damage
 * PSO:0100005 plant oomycete disease
-
+***
 * PSO:0100006 insect damage (not currently in ontology)
 * PSO:0100010 to PSO:0100117 Species grouping terms (not currently in ontology)
 
