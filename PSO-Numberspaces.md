@@ -49,17 +49,10 @@
 * PSO:0000233 cassava whitefly
 * PSO:0000234 caliothrips masculinus
 * PSO:0000235 cassava brown streak virus disease
-
 * PSO:0000236 cassava green mite
 * PSO:0000237 acaro solitario
 * PSO:0000238 cassava mealybug
-
-
-
-
-* PSO:0100004 nematode damage	
-* PSO:0100006 insect damage	
-
+* PSO:0000239 cassava Piptoporellus root rot fungal disease
 * PSO:0000240 arachnid damage	
 * PSO:0000241 bird damage	
 * PSO:0000242 rodent damage
@@ -68,5 +61,7 @@
 
 * PSO:0100001 plant bacterial disease	
 * PSO:0100002 plant fungal disease	
-* PSO:0100003 plant viral disease	
+* PSO:0100003 plant viral disease
+* PSO:0100004 nematode damage
 * PSO:0100005 plant oomycete disease	
+* PSO:0100006 insect damage	
