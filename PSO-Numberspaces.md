@@ -34,8 +34,12 @@
 * PSO:0000186 rice oomycete disease
 * PSO:0000187 maize oomycete disease	
 * PSO:0000188 cassava oomycete disease	
+* PSO:0000189 cassava Fungal disease	
+* PSO:0000190 cassava bacterial disease
+* PSO:0000191 cassava viral disease
+* PSO:0000192 to PSO:0000239 cassava diseases
 
-
+* 
 
 
 
