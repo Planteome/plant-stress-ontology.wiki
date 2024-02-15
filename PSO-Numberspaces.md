@@ -6,8 +6,8 @@
 * PSO:0000006 n/a
 * PSO:0000007 n/a
 * PSO:0000008 n/a
-* PSO:0000009 n/a
-* PSO:0000010 n/a
+* PSO:0000009 grape viral disease (new)
+* PSO:0000010 grape oomycete disease (new)
 * PSO:0000011 biotic plant stress
 * PSO:0000012 abiotic plant stress
 * PSO:0000013 plant disease
