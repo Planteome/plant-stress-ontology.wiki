@@ -45,17 +45,17 @@
 ***
 * PSO:0000192 to PSO:0000231 cassava diseases
 ***
-* PSO:0000232 cassava scale (not currently in ontology)
-* PSO:0000233 cassava whitefly (not currently in ontology)
-* PSO:0000234 caliothrips masculinus (not currently in ontology)
+* PSO:0000232 cassava scale
+* PSO:0000233 cassava whitefly
+* PSO:0000234 Caliothrips masculinus
 * PSO:0000235 cassava brown streak virus disease
-* PSO:0000236 cassava green mite (not currently in ontology)
-* PSO:0000237 acaro solitario (not currently in ontology)
-* PSO:0000238 cassava mealybug (not currently in ontology)
+* PSO:0000236 cassava green mite
+* PSO:0000237 Acaro solitario
+* PSO:0000238 cassava mealybugdamage
 * PSO:0000239 cassava Piptoporellus root rot fungal disease
-* PSO:0000240 arachnid damage (not currently in ontology)
-* PSO:0000241 bird damage (not currently in ontology)
-* PSO:0000242 rodent damage (not currently in ontology)
+* PSO:0000240 plant arachnid damage
+* PSO:0000241 plant bird damage
+* PSO:0000242 plant rodent damage
 
 ***
 
