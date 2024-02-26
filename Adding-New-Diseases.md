@@ -11,8 +11,8 @@
 
 ## For animal damage:
 * animaldamage.tsv - for upper level categorical classes
-* animaldamage_grape.tsv
 * animaldamage_cassava.tsv
+* animaldamage_grape.tsv
 * animaldamage_maize.tsv
 * animaldamage_potato.tsv
 * animaldamage_rice.tsv
