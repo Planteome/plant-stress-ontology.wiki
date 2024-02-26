@@ -62,9 +62,9 @@
 * PSO:0100001 plant bacterial disease
 * PSO:0100002 plant fungal disease
 * PSO:0100003 plant viral disease
-* PSO:0100004 nematode damage
+* PSO:0100004 plant nematode damage
 * PSO:0100005 plant oomycete disease
-* PSO:0100006 insect damage
+* PSO:0100006 plant insect damage
 ***
 * PSO:0100010 to PSO:0100117 Species grouping terms (not currently in ontology)
 
