@@ -66,7 +66,7 @@
 * PSO:0100005 plant oomycete disease
 * PSO:0100006 plant insect damage
 ***
-* PSO:0100010 to PSO:0100117 Species grouping terms (not currently in ontology)
+* PSO:0100010 to PSO:0100117 Species grouping terms (not currently in ontology; currently in "diseasestoadd.tsv" file)
 
 
 
