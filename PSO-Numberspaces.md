@@ -45,13 +45,13 @@
 ***
 * PSO:0000192 to PSO:0000231 cassava diseases
 ***
-* PSO:0000232 cassava scale
-* PSO:0000233 cassava whitefly
-* PSO:0000234 Caliothrips masculinus
+* PSO:0000232 cassava scale damage
+* PSO:0000233 cassava whitefly damage
+* PSO:0000234 cassava Caliothrips masculinus damage
 * PSO:0000235 cassava brown streak virus disease
-* PSO:0000236 cassava green mite
-* PSO:0000237 Acaro solitario
-* PSO:0000238 cassava mealybugdamage
+* PSO:0000236 cassava green mite damage
+* PSO:0000237 cassava Acaro solitario damage
+* PSO:0000238 cassava mealybug damage
 * PSO:0000239 cassava Piptoporellus root rot fungal disease
 * PSO:0000240 plant arachnid damage
 * PSO:0000241 plant bird damage
