@@ -1,5 +1,5 @@
-- Find the correct TSV file in: GitHub/plant-stress-ontology/src/patterns/data/default/
-- For animal damage:
+# Find the correct TSV file in: GitHub/plant-stress-ontology/src/patterns/data/default/
+## For animal damage:
 * animaldamage_grape.tsv
 * animaldamage_cassava.tsv
 * animaldamage_maize.tsv
