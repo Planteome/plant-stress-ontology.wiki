@@ -1,4 +1,5 @@
-# Find the correct TSV file in: GitHub/plant-stress-ontology/src/patterns/data/default/
+# Find the correct TSV: 
+- path: ~GitHub/plant-stress-ontology/src/patterns/data/default/
 ## For animal damage:
 * animaldamage.tsv - for upper level categorical classes
 * animaldamage_grape.tsv
@@ -16,4 +17,17 @@
 * disease_potato.tsv
 * disease_rice.tsv
 * disease_wheat.tsv
+
+# Add diseases, following the tsv template:
+* defined_class	
+* disease (name)
+* pathogen (NCBI TaxonID)
+* host (NCBI TaxonID)
+* plantstructure (PO ID)
+* synonyms (separate with a pipe character) 
+* altid (PDO ID?)
+* orcid	(of curator)
+* source (PubMed, DOI etc)
+* comment (free text)
+
 
