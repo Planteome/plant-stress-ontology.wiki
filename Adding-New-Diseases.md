@@ -21,9 +21,9 @@
 # To add diseases/damage, following the tsv template:
 * defined_class	(assigned PSO:ID- see PSO Numberspaces)
 * disease (name)
-* pathogen (NCBI TaxonID)
+* pathogen (e.g. NCBI TaxonID|NCBI TaxonID )
 * host (NCBI TaxonID)
-* plantstructure (PO ID)
+* plantstructure (PO ID, can be more than 1, add pipe)
 * synonyms (separate with a pipe character) 
 * altid (PDO ID?)
 * orcid	(of curator)
