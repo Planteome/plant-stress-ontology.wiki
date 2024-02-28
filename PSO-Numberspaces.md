@@ -6,17 +6,17 @@
 * PSO:0000006 n/a
 * PSO:0000007 n/a
 * PSO:0000008 n/a
-* PSO:0000009 grape viral disease (new)
-* PSO:0000010 grape oomycete disease (new)
+* PSO:0000009 grape viral disease
+* PSO:0000010 grape oomycete disease
 * PSO:0000011 biotic plant stress
 * PSO:0000012 abiotic plant stress
 * PSO:0000013 plant disease
-* PSO:0000014 potato bacterial disease (new)
-* PSO:0000015 potato fungal disease (new)
-* PSO:0000016 potato viral disease (new)
-* PSO:0000017 potato oomycete disease (new)
-* PSO:0000018 grape bacterial disease (new)
-* PSO:0000019 grape fungal disease (new)
+* PSO:0000014 potato bacterial disease
+* PSO:0000015 potato fungal disease
+* PSO:0000016 potato viral disease
+* PSO:0000017 potato oomycete disease
+* PSO:0000018 grape bacterial disease
+* PSO:0000019 grape fungal disease
 * PSO:0000020 Bipolaris oryzae pecky rice fungal disease
 * PSO:0000021 Curvularia pecky rice fungal disease
 * PSO:0000022 Fusarium pecky rice fungal disease
