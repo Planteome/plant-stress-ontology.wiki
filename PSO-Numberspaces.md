@@ -58,7 +58,10 @@
 * PSO:0000242 plant rodent damage
 
 ***
+* PSO:0000243 to PSO:0000xxx grape diseases
 
+
+***
 * PSO:0100001 plant bacterial disease
 * PSO:0100002 plant fungal disease
 * PSO:0100003 plant viral disease
