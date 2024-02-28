@@ -1,3 +1,17 @@
+# To add diseases/damage, following the tsv template:
+- Can have more than one pathogen, plant structure and synonym, add pipe to separate
+* defined_class	(assigned PSO:ID- see PSO Numberspaces)
+* disease (name)
+* pathogen (e.g. NCBITaxon:ID|NCBITaxon:ID )
+* host (NCBITaxon:ID)
+* plantstructure (PO:ID from plant structure branch )
+* synonyms (separate with a pipe character) 
+* altid (PDO ID?)
+* orcid	(of curator or name)
+* source (PubMed, DOI etc)
+* comment (free text)
+
+
 # Find the correct TSV: 
 - path: ~GitHub/plant-stress-ontology/src/patterns/data/default/
 ## For plant diseases:
@@ -18,16 +32,6 @@
 * animaldamage_rice.tsv
 * animaldamage_wheat.tsv
 
-# To add diseases/damage, following the tsv template:
-* defined_class	(assigned PSO:ID- see PSO Numberspaces)
-* disease (name)
-* pathogen (e.g. NCBI TaxonID|NCBI TaxonID )
-* host (NCBI TaxonID)
-* plantstructure (PO ID, can be more than 1, add pipe)
-* synonyms (separate with a pipe character) 
-* altid (PDO ID?)
-* orcid	(of curator)
-* source (PubMed, DOI etc)
-* comment (free text)
+
 
 
