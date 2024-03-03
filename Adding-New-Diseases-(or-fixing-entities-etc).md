@@ -2,13 +2,13 @@
 - Can have more than one pathogen, plant structure and synonym, add pipe to separate
 * defined_class	(assigned PSO:ID- see PSO Numberspaces)
 * disease (name)
-* pathogen (e.g. NCBITaxon:ID|NCBITaxon:ID )
+* pathogen (e.g. NCBITaxon:ID|NCBITaxon:ID)
 * host (NCBITaxon:ID)
-* plantstructure (PO:ID from plant structure branch )
+* plantstructure (PO:ID from plant structure branch)
 * synonyms (separate with a pipe character) 
 * altid (PDO ID?)
 * orcid	(of curator or name)
-* source (PubMed, DOI etc)
+* source (dbxref to PubMed, DOI, APSNet, etc)
 * comment (free text)
 
 
