@@ -58,7 +58,7 @@
 * PSO:0000242 plant rodent damage
 
 ***
-* PSO:0000243 to PSO:0000xxx grape diseases
+* PSO:0000243 to PSO:0000350 grape diseases
 
 
 ***
