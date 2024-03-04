@@ -23,8 +23,8 @@
 ***
 * PSO:0000023 to PSO:0000119 maize diseases
 ***
-* PSO:0000120 to PSO:0000123- rice diseases
-* PSO:0000124 to PSO:0000176- rice diseases
+* PSO:0000120 to PSO:0000176- rice diseases
+* PSO:0000400 to PSO:0000500- more rice diseases
 ***
 * PSO:0000177 wheat bacterial disease	
 * PSO:0000178 wheat bacterial leaf blight	
