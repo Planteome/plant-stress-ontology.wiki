@@ -1,3 +1,10 @@
+From animal damage yaml file: 
+
+* PSO:1000001 " damage_causes_dysfunction_of:"
+* PSO:1000002 "has_infestious_agent:" "damage has causal agent" 
+
+***
+
 * PSO:0000001 plant stress
 * PSO:0000002 n/a
 * PSO:0000003 n/a
@@ -76,6 +83,3 @@
 * PSO:0100006 plant insect damage
 ***
 * PSO:0100010 to PSO:0100117 Species grouping terms (not currently in ontology; currently in "plantdiseasegroups.tsv" file)
-
-
-
