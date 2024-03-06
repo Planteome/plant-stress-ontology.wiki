@@ -4,7 +4,6 @@ From animal damage yaml file:
 * PSO:1000002 "has_infestious_agent:" "damage has causal agent" 
 
 ***
-
 * PSO:0000001 plant stress
 * PSO:0000002 n/a
 * PSO:0000003 n/a
@@ -63,16 +62,17 @@ From animal damage yaml file:
 * PSO:0000240 plant arachnid damage
 * PSO:0000241 plant bird damage
 * PSO:0000242 plant rodent damage
-
 ***
 * PSO:0000243 to PSO:0000350 grape diseases
 * PSO:0000351 grape nematode damage
 * PSO:0000352 grape citrus nematode damage
 * PSO:0000353 grape dagger nematode damage
-* PSO:0000354 | grape needle nematode damage
-* PSO:0000355 | grape ring nematode damage
-* PSO:0000356 | grape root-knot nematode damage  
-* PSO:0000357 | grape root-lesion nematode damage
+* PSO:0000354 grape needle nematode damage
+* PSO:0000355 grape ring nematode damage
+* PSO:0000356 grape root-knot nematode damage  
+* PSO:0000357 grape root-lesion nematode damage
+***
+* PSO:0000400 to PSO:0000500 potato diseases
 
 ***
 * PSO:0100001 plant bacterial disease
