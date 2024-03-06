@@ -8,7 +8,7 @@ This repository is set up using the OBO Foundry standard [ODK](https://github.co
 
 * Clone the Plant Stress Ontology repository, if not already done, and pull any updates  
 
-* Go to the PSO/src/ontology folder and run the following commands depending on what’s needed:
+* Go to the **PSO/src/ontology** folder and run the following commands depending on what’s needed:
 
 * Updating the Imports: : sh run.sh make refresh-XXX, where XXX is the prefix of the ontology you want to refresh the imports; e.g. sh run.sh make refresh-ncbitaxon for ncbi
 
