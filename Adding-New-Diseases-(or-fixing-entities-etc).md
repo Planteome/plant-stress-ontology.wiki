@@ -4,7 +4,7 @@
 * disease (name)
 * pathogen (e.g. NCBITaxon:ID|NCBITaxon:ID)
 * host (NCBITaxon:ID)
-* plantstructure (PO:ID from plant structure branch)
+* plantstructure (PO:ID from plant structure branch, >1 separate with pipe eg. PO:ID|PO:ID)
 * synonyms (separate with a pipe character) 
 * altid (PDO ID?)
 * orcid	(of curator or name)
