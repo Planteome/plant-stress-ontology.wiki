@@ -71,8 +71,27 @@ From animal damage yaml file:
 * PSO:0000355 grape ring nematode damage
 * PSO:0000356 grape root-knot nematode damage  
 * PSO:0000357 grape root-lesion nematode damage
+* PSO:0000358 grape insect damage	
+* PSO:0000359 grape arachnid damage
+* PSO:0000360 grape bird damage	
+* PSO:0000361 grape rodent damage	 
+
 ***
 * PSO:0000400 to PSO:0000500 potato diseases
+
+***
+* PSO:0000501 cassava nematode damage	
+* PSO:0000502 cassava insect damage	
+* PSO:0000503 cassava arachnid damage	
+* PSO:0000504 cassava bird damage	
+* PSO:0000505 cassava rodent damage
+
+***
+* PSO:0000506 potato nematode damage	
+* PSO:0000507 potato insect damage
+* PSO:0000508 potato arachnid damage
+* PSO:0000509 potato bird damage
+* PSO:0000510 potato rodent damage
 
 ***
 * PSO:0100001 plant bacterial disease
