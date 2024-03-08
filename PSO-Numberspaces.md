@@ -1,3 +1,7 @@
+For complete details: see [PSO Numberspaces gsheet](https://docs.google.com/spreadsheets/d/1GISJNVZBpOyrlz_bvSmwsw2GHBz7eVUaqWTdTw2Jg0E/edit?usp=sharing)
+
+
+
 From animal damage yaml file: 
 
 * PSO:1000001 " damage_causes_dysfunction_of:"
