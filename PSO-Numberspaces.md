@@ -77,7 +77,7 @@ From animal damage yaml file:
 * PSO:0000361 grape rodent damage	 
 
 ***
-* PSO:0000500 to PSO:0000600 potato diseases
+* PSO:0000600 to PSO:0000700 potato diseases
 
 ***
 * PSO:0000501 cassava nematode damage	
