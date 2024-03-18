@@ -7,8 +7,8 @@
 * Run the following commands (depending on what’s needed):
 
 
-* Updating the Imports sh run.sh make refresh-XXX 
-- where XXX is the prefix of the ontology you want to refresh the imports; e.g. sh run.sh make refresh-ncbitaxon for ncbi
+* Updating the Imports sh run.sh make refresh-XXX ,where XXX is the prefix of the ontology you want to refresh the imports
+** For NCBI:  sh run.sh make refresh-ncbitaxon 
 
 * Updating the Patterns: sh run.sh make ../patterns/definitions.owl -B IMP=false
 
