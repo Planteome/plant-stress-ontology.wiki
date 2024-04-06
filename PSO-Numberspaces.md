@@ -78,10 +78,6 @@ From animal damage yaml file:
 * PSO:0000359 grape arachnid damage
 * PSO:0000360 grape bird damage	
 * PSO:0000361 grape rodent damage	 
-
-***
-* PSO:0000600 to PSO:0000700 potato diseases
-
 ***
 * PSO:0000501 cassava nematode damage	
 * PSO:0000502 cassava insect damage	
@@ -95,7 +91,11 @@ From animal damage yaml file:
 * PSO:0000508 potato arachnid damage
 * PSO:0000509 potato bird damage
 * PSO:0000510 potato rodent damage
-
+***
+* PSO:0000600 to PSO:0000699 potato diseases
+***
+***
+* PSO:0000700 to PSO:0000799 wheat diseases
 ***
 * PSO:0100001 plant bacterial disease
 * PSO:0100002 plant fungal disease
