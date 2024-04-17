@@ -5,7 +5,9 @@ From animal damage yaml file:
 
 * PSO:1000001 " damage_causes_dysfunction_of:"
 * PSO:1000002 "has_infestious_agent:" "damage has causal agent" 
-
+***
+Andy Deans- for plant galls
+ID range: PSO:2000000 to  PSO:2001000
 ***
 * PSO:0000001 plant stress
 * PSO:0000002 n/a
