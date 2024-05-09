@@ -1,19 +1,6 @@
-# To add diseases/damage, following the tsv template:
-- Can have more than one pathogen, plant structure and synonym, add pipe to separate
-* defined_class	(assigned PSO:ID- see PSO Numberspaces)
-* disease (name)
-* pathogen (e.g. NCBITaxon:ID|NCBITaxon:ID)
-* host (NCBITaxon:ID)
-* plantstructure (PO:ID from plant structure branch, >1 separate with pipe eg. PO:ID|PO:ID)
-* synonyms (separate with a pipe character) 
-* altid (PDO ID?)
-* orcid	(of curator or name)
-* source (dbxref to PubMed, DOI, APSNet, etc)
-* comment (free text)
-
-
 # Find the correct TSV: 
 - path: ~GitHub/plant-stress-ontology/src/patterns/data/default/
+
 ## For plant diseases:
 * disease.tsv - for upper level categorical classes
 * disease_cassava.tsv
@@ -34,4 +21,19 @@
 
 
 
+
+
+
+# To add diseases/damage, following the tsv template:
+- Can have more than one pathogen, plant structure and synonym, add pipe to separate
+* defined_class	(assigned PSO:ID- see PSO Numberspaces)
+* disease (name)
+* pathogen (e.g. NCBITaxon:ID|NCBITaxon:ID)
+* host (NCBITaxon:ID)
+* plantstructure (PO:ID from plant structure branch, >1 separate with pipe eg. PO:ID|PO:ID)
+* synonyms (separate with a pipe character) 
+* altid (PDO ID?)
+* orcid	(of curator or name)
+* source (dbxref to PubMed, DOI, APSNet, etc)
+* comment (free text)
 
