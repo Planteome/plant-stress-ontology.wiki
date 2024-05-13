@@ -2,7 +2,7 @@
 
 * Start Docker Desktop app
 
-* Navigate in terminal to the **PSO/src/ontology** folder: e.g. /Users/cooperl/GitHub/plant-stress-ontology/src/ontology
+* Navigate in terminal to the **PSO folder: e.g. /Users/cooperl/GitHub/plant-stress-ontology/src/patterns/data/default
 
 * Run the following commands (depending on what’s needed):
 
