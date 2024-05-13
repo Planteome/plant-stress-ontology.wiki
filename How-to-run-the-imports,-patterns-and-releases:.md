@@ -11,6 +11,6 @@
 * * For NCBI:  sh run.sh make refresh-ncbitaxon
 * * For all:  sh run.sh make all_imports
 
-* Updating the Patterns: sh run.sh make ../patterns/definitions.owl -B IMP=false
+* Updating the Patterns: **sh run.sh make ../patterns/definitions.owl -B IMP=false**
 
 * Doing a Release: sh run.sh make prepare_release -B
