@@ -3,7 +3,7 @@
 
 ## For plant diseases:
 * disease.tsv - for upper level categorical classes
-* disease_cassava.tsv
+* cassava_disease.tsv
 * disease_grape.tsv
 * disease_maize.tsv
 * disease_potato.tsv
@@ -21,9 +21,6 @@
 
 
 
-
-
-
 # To add diseases/damage, following the tsv template:
 - Can have more than one pathogen, plant structure and synonym, add pipe to separate
 * defined_class	(assigned PSO:ID- see PSO Numberspaces)
@@ -37,3 +34,10 @@
 * source (dbxref to PubMed, DOI, APSNet, etc)
 * comment (free text)
 
+# To add animal damages, follow the tsv template:
+- Can have more than one pathogen, plant structure and synonym, add pipe to separate
+* defined_class	(assigned PSO:ID- see PSO Numberspaces)
+* disease (name)
+* pathogen (e.g. NCBITaxon:ID|NCBITaxon:ID)
+* host (NCBITaxon:ID)
+* plantstructure (PO:ID from plant structure branch, >1 separate with pipe eg. PO:ID|PO:ID)
