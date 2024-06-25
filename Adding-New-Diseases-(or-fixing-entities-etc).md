@@ -3,21 +3,29 @@
 
 ## For plant diseases:
 * disease.tsv - for upper level categorical classes
+* banana_disease.tsv
+* bean_disease.tsv
 * cassava_disease.tsv
-* disease_grape.tsv
-* disease_maize.tsv
-* disease_potato.tsv
-* disease_rice.tsv
-* disease_wheat.tsv
+* grape_disease.tsv
+* maize_disease.tsv
+* potato_disease.tsv
+* rice_disease.tsv
+* sorghum_disease.tsv
+* soybean_disease.tsv
+* wheat_disease.tsv
 
 ## For animal damage:
 * animaldamage.tsv - for upper level categorical classes
-* animaldamage_cassava.tsv
-* animaldamage_grape.tsv
-* animaldamage_maize.tsv
-* animaldamage_potato.tsv
-* animaldamage_rice.tsv
-* animaldamage_wheat.tsv
+* banana_ animaldamage.tsv
+* bean_animaldamage.tsv
+* cassava_animaldamage.tsv
+* grape_animaldamage.tsv
+* maize_animaldamage.tsv
+* potato_animaldamage.tsv
+* rice_animaldamage.tsv
+* sorghum_animaldamage.tsv
+* soybean_animaldamage.tsv
+* wheat_animaldamage.tsv
 
 
 
