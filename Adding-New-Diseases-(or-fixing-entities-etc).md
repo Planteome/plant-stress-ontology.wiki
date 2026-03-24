@@ -29,13 +29,13 @@
 
 
 
-# To add diseases/damage, following the tsv template:
+# To add diseases, following the tsv template:
 - Can have more than one pathogen, plant structure and synonym, add pipe to separate
 * defined_class	(assigned PSO:ID- see PSO Numberspaces)
 * disease (name)
 * pathogen (e.g. NCBITaxon:ID|NCBITaxon:ID)
 * host (NCBITaxon:ID)
-* plantstructure (PO:ID from plant structure branch, >1 separate with pipe eg. PO:ID|PO:ID)
+* plant structure (PO:ID from plant structure branch, >1 separate with pipe eg. PO:ID|PO:ID)
 * synonyms (separate with a pipe character) 
 * altid (PDO ID?)
 * orcid	(of curator or name)
@@ -43,9 +43,9 @@
 * comment (free text)
 
 # To add animal damages, follow the tsv template:
-- Can have more than one pathogen, plant structure and synonym, add pipe to separate
+- Can have more than one causal agent (animal), plant structure and synonym, add pipe to separate
 * defined_class	(assigned PSO:ID- see PSO Numberspaces)
 * disease (name)
-* pathogen (e.g. NCBITaxon:ID|NCBITaxon:ID)
+* causal agent (animal) (e.g. NCBITaxon:ID|NCBITaxon:ID)
 * host (NCBITaxon:ID)
-* plantstructure (PO:ID from plant structure branch, >1 separate with pipe eg. PO:ID|PO:ID)
+* plant structure (PO:ID from plant structure branch, >1 separate with pipe eg. PO:ID|PO:ID)
