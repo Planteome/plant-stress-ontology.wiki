@@ -1,5 +1,6 @@
 # Find the correct TSV: 
-- path: ~GitHub/plant-stress-ontology/src/patterns/data/default/
+*  path: ~GitHub/plant-stress-ontology/src/patterns/data/default/
+* After modifying the tsv files, run the patterns to incorporate the changes
 
 ## For plant diseases:
 * disease.tsv - for upper level categorical classes
